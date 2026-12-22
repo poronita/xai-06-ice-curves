@@ -1,0 +1,20 @@
+[
+  {
+    "feature": "bmi",
+    "average_change": 87.2232,
+    "spread_of_changes": 22.5912,
+    "go_the_other_way": 0.0
+  },
+  {
+    "feature": "s5",
+    "average_change": 70.7081,
+    "spread_of_changes": 20.229,
+    "go_the_other_way": 0.0
+  },
+  {
+    "feature": "bp",
+    "average_change": 31.2312,
+    "spread_of_changes": 19.4885,
+    "go_the_other_way": 0.0068
+  }
+]
